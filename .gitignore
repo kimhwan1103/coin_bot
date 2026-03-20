@@ -1,0 +1,15 @@
+# Environment variables (API keys, secrets)
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Logs
+logs/
+
+# Backtest results
+backtest_*.csv
